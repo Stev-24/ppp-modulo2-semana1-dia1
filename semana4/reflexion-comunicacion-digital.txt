@@ -1,8 +1,8 @@
 Reflexión sobre comunicación digital responsable – Módulo 2 Semana 1 Día 1
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Marcos Steven Diaz
+Fecha: 06/05/2026
+Nombre de la rama: marcos_steven_diaz
 
 Escribe una reflexión de 6 a 8 líneas respondiendo:
 
@@ -19,3 +19,4 @@ En tu respuesta menciona al menos dos de estas ideas:
 - transparencia
 
 Respuesta:
+Una comunidad necesita herramientas digitales porque permiten compartir información clara y evitar confusiones entre las personas. También ayudan a fortalecer la participación ciudadana, ya que la comunidad puede enviar propuestas, expresar necesidades y sentirse escuchada. Cuando una plataforma responde con responsabilidad, se genera confianza comunitaria y se promueve una mejor convivencia digital. Además, el uso de un lenguaje claro permite que más personas comprendan los mensajes y participen de forma adecuada. Estas herramientas también ayudan a prevenir la desinformación, porque permiten publicar avisos confiables y orientaciones oportunas. Por eso, una plataforma comunitaria no solo debe funcionar técnicamente, sino también aportar a la transparencia, la cultura de paz y la comunicación responsable.

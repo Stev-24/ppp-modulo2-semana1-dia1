@@ -1,47 +1,63 @@
-Conceptos básicos de Express – Módulo 2 Semana 1 Día 1
-
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
-
-Responde con tus propias palabras.
+Nombre del estudiante: Marcos Steven Diaz
+Fecha: 06/05/2026
+Nombre de la rama: marcos_steven_diaz
 
 1. ¿Qué es Express?
 
 Respuesta:
+Express es una herramienta que se usa con Node.js para crear servidores de manera más sencilla y organizada. Permite manejar rutas, solicitudes y respuestas sin tener que escribir tanto código desde cero.
 
-2. ¿Qué diferencia básica hay entre Node.js y Express?
-
-Respuesta:
-
-3. ¿Qué hace el comando npm install express?
+2. ¿Cuál es la diferencia básica entre Node.js y Express?
 
 Respuesta:
+Node.js permite ejecutar JavaScript fuera del navegador y crear servidores. Express funciona sobre Node.js y facilita la creación de rutas, respuestas y manejo de solicitudes.
 
-4. ¿Qué hace el comando npm start en esta práctica?
-
-Respuesta:
-
-5. ¿Qué es una ruta en Express?
+3. ¿Para qué sirve npm install express?
 
 Respuesta:
+Sirve para instalar Express dentro del proyecto y poder usarlo en el archivo server.js.
 
-6. ¿Para qué usamos una ruta GET?
-
-Respuesta:
-
-7. ¿Para qué usamos una ruta POST?
+4. ¿Qué es una ruta en un servidor?
 
 Respuesta:
+Una ruta es una dirección específica del servidor que responde a una solicitud. Por ejemplo, /campania o /avisos muestran información diferente.
 
-8. ¿Qué significa req en una ruta?
-
-Respuesta:
-
-9. ¿Qué significa res en una ruta?
+5. ¿Para qué sirve una ruta GET?
 
 Respuesta:
+Sirve para consultar información del servidor, como mensajes, campañas o avisos.
 
-10. ¿Cómo puede servir Express para construir herramientas de comunicación comunitaria?
+6. ¿Para qué sirve una ruta POST?
 
 Respuesta:
+Sirve para enviar información al servidor, por ejemplo una propuesta o mensaje de la comunidad.
+
+7. ¿Qué significa req en Express?
+
+Respuesta:
+req significa request o solicitud. Contiene la información que llega desde el cliente hacia el servidor.
+
+8. ¿Qué significa res en Express?
+
+Respuesta:
+res significa response o respuesta. Sirve para enviar una respuesta desde el servidor hacia el cliente.
+
+9. ¿Qué hace app.get?
+
+Respuesta:
+app.get crea una ruta que responde cuando el cliente solicita información mediante el método GET.
+
+10. ¿Qué hace app.post?
+
+Respuesta:
+app.post crea una ruta que recibe información enviada por el cliente mediante el método POST.
+
+11. ¿Qué mensaje viste al abrir http://localhost:3000?
+
+Respuesta:
+Vi un mensaje de bienvenida del servidor Express relacionado con la comunicación y participación comunitaria.
+
+12. ¿Cómo se relaciona Express con una plataforma comunitaria?
+
+Respuesta:
+Express permite crear rutas para publicar información, mostrar avisos y recibir propuestas. Esto ayuda a que una plataforma comunitaria pueda informar y escuchar a las personas de forma organizada.

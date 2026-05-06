@@ -1,8 +1,8 @@
 Temas actuales de comunicación digital – Módulo 2 Semana 1 Día 1
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Marcos Steven Diaz
+Fecha: 06/05/2026
+Nombre de la rama: marcos_steven_diaz
 
 Lee los temas sugeridos por el docente de comunicaciones durante la clase y responde.
 
@@ -10,19 +10,24 @@ Lee los temas sugeridos por el docente de comunicaciones durante la clase y resp
 Ejemplos: desinformación, IA generativa, confianza en noticias, convivencia digital, gobernanza de plataformas, violencia digital, participación juvenil.
 
 Respuesta:
+Uno de los temas actuales mencionados fue la desinformación en los espacios digitales, especialmente cuando se comparten noticias, mensajes o publicaciones sin verificar si son ciertos.
 
 2. ¿Por qué ese tema afecta la participación ciudadana?
 
 Respuesta:
+Afecta la participación ciudadana porque las personas pueden tomar decisiones, opinar o actuar a partir de información falsa o incompleta. Cuando no hay información clara, se debilita la confianza y se generan confusiones dentro de la comunidad.
 
 3. ¿Qué riesgo puede generar para una comunidad?
 
 Respuesta:
+Puede generar rumores, conflictos, miedo, división entre las personas y pérdida de confianza en los medios o en las instituciones. También puede hacer que se compartan mensajes dañinos o irresponsables.
 
 4. ¿Qué acción responsable podría tomar una comunidad frente a ese tema?
 
 Respuesta:
+Una comunidad puede verificar la fuente de la información antes de compartirla, comparar los datos con medios confiables y promover una comunicación respetuosa. También puede evitar difundir cadenas, rumores o publicaciones que no tengan respaldo.
 
 5. ¿Cómo podría ayudar una plataforma digital comunitaria a informar mejor sobre ese tema?
 
 Respuesta:
+Una plataforma digital comunitaria podría publicar avisos claros, campañas de orientación y recomendaciones para identificar información falsa. También podría recibir propuestas de la comunidad y responder de forma transparente para fortalecer la confianza colectiva.
